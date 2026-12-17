@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Dronaki"><title>Dronaki</title>
+<g transform="rotate(0 256 256)">
+<circle cx="140.0" cy="168.0" r="64.0" fill="#ffffff" fill-opacity="0.85" stroke="#e74c3c" stroke-width="15.0"/>
+<ellipse cx="140.0" cy="168.0" rx="46.0" ry="11.0" fill="#e74c3c" fill-opacity="0.35" transform="rotate(-25 140.0 168.0)"/>
+<circle cx="372.0" cy="168.0" r="64.0" fill="#ffffff" fill-opacity="0.85" stroke="#27ae60" stroke-width="15.0"/>
+<ellipse cx="372.0" cy="168.0" rx="46.0" ry="11.0" fill="#27ae60" fill-opacity="0.35" transform="rotate(25 372.0 168.0)"/>
+<circle cx="140.0" cy="348.0" r="64.0" fill="#ffffff" fill-opacity="0.85" stroke="#2e86de" stroke-width="15.0"/>
+<ellipse cx="140.0" cy="348.0" rx="46.0" ry="11.0" fill="#2e86de" fill-opacity="0.35" transform="rotate(25 140.0 348.0)"/>
+<circle cx="372.0" cy="348.0" r="64.0" fill="#ffffff" fill-opacity="0.85" stroke="#f1c40f" stroke-width="15.0"/>
+<ellipse cx="372.0" cy="348.0" rx="46.0" ry="11.0" fill="#f1c40f" fill-opacity="0.35" transform="rotate(-25 372.0 348.0)"/>
+<line x1="140.0" y1="168.0" x2="256.0" y2="258.0" stroke="#1f3a5f" stroke-width="20.0" stroke-linecap="round"/>
+<line x1="372.0" y1="168.0" x2="256.0" y2="258.0" stroke="#1f3a5f" stroke-width="20.0" stroke-linecap="round"/>
+<line x1="140.0" y1="348.0" x2="256.0" y2="258.0" stroke="#1f3a5f" stroke-width="20.0" stroke-linecap="round"/>
+<line x1="372.0" y1="348.0" x2="256.0" y2="258.0" stroke="#1f3a5f" stroke-width="20.0" stroke-linecap="round"/>
+<circle cx="140.0" cy="168.0" r="13.0" fill="#1f3a5f"/>
+<circle cx="372.0" cy="168.0" r="13.0" fill="#1f3a5f"/>
+<circle cx="140.0" cy="348.0" r="13.0" fill="#1f3a5f"/>
+<circle cx="372.0" cy="348.0" r="13.0" fill="#1f3a5f"/>
+<path d="M202.0,200.0 H310.0 Q340.0,200.0 340.0,230.0 V286.0 Q340.0,316.0 310.0,316.0 H256.0 L250.0,328.0 H218.0 L212.0,316.0 H202.0 Q172.0,316.0 172.0,286.0 V230.0 Q172.0,200.0 202.0,200.0 Z" fill="#1f3a5f"/>
+<rect x="190.0" y="214.0" width="132.0" height="70.0" rx="24.0" fill="#eaf4ff"/>
+<circle cx="228.0" cy="246.0" r="17.0" fill="#ffffff" stroke="#1f3a5f" stroke-width="3.0"/>
+<circle cx="233.0" cy="241.0" r="9.0" fill="#1f3a5f"/>
+<circle cx="236.0" cy="237.0" r="3.0" fill="#ffffff"/>
+<circle cx="284.0" cy="246.0" r="17.0" fill="#ffffff" stroke="#1f3a5f" stroke-width="3.0"/>
+<circle cx="289.0" cy="241.0" r="9.0" fill="#1f3a5f"/>
+<circle cx="292.0" cy="237.0" r="3.0" fill="#ffffff"/>
+<path d="M244.0,270.0 Q256.0,284.0 268.0,270.0" fill="none" stroke="#1f3a5f" stroke-width="5.0" stroke-linecap="round"/>
+<circle cx="256.0" cy="302.0" r="7.0" fill="#2ecc71"/>
+</g>
+</svg>

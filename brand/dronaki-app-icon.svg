@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Dronaki"><title>Dronaki</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3ff"/><stop offset="1" stop-color="#eef8ff"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#sky)"/><path d="M70,430 C150,380 210,460 290,420 S420,360 452,400" fill="none" stroke="#1f3a5f" stroke-opacity=".35" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22"/><g transform="rotate(0 256 236)">
+<circle cx="151.6" cy="156.8" r="57.6" fill="#ffffff" fill-opacity="0.85" stroke="#e74c3c" stroke-width="13.5"/>
+<ellipse cx="151.6" cy="156.8" rx="41.4" ry="9.9" fill="#e74c3c" fill-opacity="0.35" transform="rotate(-25 151.6 156.8)"/>
+<circle cx="360.4" cy="156.8" r="57.6" fill="#ffffff" fill-opacity="0.85" stroke="#27ae60" stroke-width="13.5"/>
+<ellipse cx="360.4" cy="156.8" rx="41.4" ry="9.9" fill="#27ae60" fill-opacity="0.35" transform="rotate(25 360.4 156.8)"/>
+<circle cx="151.6" cy="318.8" r="57.6" fill="#ffffff" fill-opacity="0.85" stroke="#2e86de" stroke-width="13.5"/>
+<ellipse cx="151.6" cy="318.8" rx="41.4" ry="9.9" fill="#2e86de" fill-opacity="0.35" transform="rotate(25 151.6 318.8)"/>
+<circle cx="360.4" cy="318.8" r="57.6" fill="#ffffff" fill-opacity="0.85" stroke="#f1c40f" stroke-width="13.5"/>
+<ellipse cx="360.4" cy="318.8" rx="41.4" ry="9.9" fill="#f1c40f" fill-opacity="0.35" transform="rotate(-25 360.4 318.8)"/>
+<line x1="151.6" y1="156.8" x2="256.0" y2="237.8" stroke="#1f3a5f" stroke-width="18.0" stroke-linecap="round"/>
+<line x1="360.4" y1="156.8" x2="256.0" y2="237.8" stroke="#1f3a5f" stroke-width="18.0" stroke-linecap="round"/>
+<line x1="151.6" y1="318.8" x2="256.0" y2="237.8" stroke="#1f3a5f" stroke-width="18.0" stroke-linecap="round"/>
+<line x1="360.4" y1="318.8" x2="256.0" y2="237.8" stroke="#1f3a5f" stroke-width="18.0" stroke-linecap="round"/>
+<circle cx="151.6" cy="156.8" r="11.7" fill="#1f3a5f"/>
+<circle cx="360.4" cy="156.8" r="11.7" fill="#1f3a5f"/>
+<circle cx="151.6" cy="318.8" r="11.7" fill="#1f3a5f"/>
+<circle cx="360.4" cy="318.8" r="11.7" fill="#1f3a5f"/>
+<path d="M207.4,185.6 H304.6 Q331.6,185.6 331.6,212.6 V263.0 Q331.6,290.0 304.6,290.0 H256.0 L250.6,300.8 H221.8 L216.4,290.0 H207.4 Q180.4,290.0 180.4,263.0 V212.6 Q180.4,185.6 207.4,185.6 Z" fill="#1f3a5f"/>
+<rect x="196.6" y="198.2" width="118.8" height="63.0" rx="21.6" fill="#eaf4ff"/>
+<circle cx="230.8" cy="227.0" r="15.3" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.7"/>
+<circle cx="235.3" cy="222.5" r="8.1" fill="#1f3a5f"/>
+<circle cx="238.0" cy="218.9" r="2.7" fill="#ffffff"/>
+<circle cx="281.2" cy="227.0" r="15.3" fill="#ffffff" stroke="#1f3a5f" stroke-width="2.7"/>
+<circle cx="285.7" cy="222.5" r="8.1" fill="#1f3a5f"/>
+<circle cx="288.4" cy="218.9" r="2.7" fill="#ffffff"/>
+<path d="M245.2,248.6 Q256.0,261.2 266.8,248.6" fill="none" stroke="#1f3a5f" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="256.0" cy="277.4" r="6.3" fill="#2ecc71"/>
+</g>
+</svg>

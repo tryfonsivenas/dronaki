@@ -1,0 +1,18 @@
+{
+  "name": "dronaki",
+  "version": "0.3.0",
+  "description": "Block coding for virtual Tello drones, in English and Greek, with a 3D simulator, swarms, weather scenarios and missions.",
+  "author": "Tryfon Sivenas",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "blockly": "^11.2.2",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Dronaki in teaching or research, please cite it as below."
+title: "Dronaki: block coding for virtual Tello drones"
+type: software
+authors:
+  - family-names: Sivenas
+    given-names: Tryfon
+    orcid: "https://orcid.org/0000-0002-4253-716X"
+version: 0.3.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/tryfonsivenas/dronaki"
+url: "https://www.sivenas.co.uk/dronaki/"
+keywords:
+  - educational drones
+  - block-based programming
+  - Blockly
+  - Tello
+  - drone swarm
+  - simulation
+  - STEM education
