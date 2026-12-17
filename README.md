@@ -3,7 +3,7 @@
 <p align="center"><b>Block coding for virtual Tello drones, in English and Greek.</b><br>
 Free, in the browser, no installation, no account, no data collection.</p>
 
-<p align="center"><a href="https://www.sivenas.co.uk/dronaki/"><b>Launch Dronaki</b></a></p>
+<p align="center"><a href="https://dronaki.com"><b>Launch Dronaki at dronaki.com</b></a></p>
 
 ![Swarm mode with four drones outdoors](docs/screenshot-swarm.png)
 

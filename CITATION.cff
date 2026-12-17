@@ -10,7 +10,7 @@ version: 0.3.0
 date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/tryfonsivenas/dronaki"
-url: "https://www.sivenas.co.uk/dronaki/"
+url: "https://dronaki.com"
 keywords:
   - educational drones
   - block-based programming

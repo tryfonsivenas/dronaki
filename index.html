@@ -4,6 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dronaki</title>
+<meta name="description" content="Dronaki: free block coding for virtual Tello drones in English and Greek. 3D simulator, swarms, weather scenarios, missions. Developed by Tryfon Sivenas.">
+<link rel="canonical" href="https://dronaki.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dronaki.com/">
+<meta property="og:title" content="Dronaki: block coding for virtual drones">
+<meta property="og:description" content="Free, in the browser, in English and Greek. Program virtual Tello drones and swarms in a 3D simulator with weather scenarios and missions.">
+<meta property="og:image" content="https://dronaki.com/brand/dronaki-logo-1600.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Tryfon Sivenas">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJEcm9uYWtpIj48dGl0bGU+RHJvbmFraTwvdGl0bGU+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYmZlM2ZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZWVmOGZmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjc2t5KSIvPjxwYXRoIGQ9Ik03MCw0MzAgQzE1MCwzODAgMjEwLDQ2MCAyOTAsNDIwIFM0MjAsMzYwIDQ1Miw0MDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzFmM2E1ZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIyIDIyIi8+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMCAyNTYgMjM2KSI+CjxjaXJjbGUgY3g9IjE1MS42IiBjeT0iMTU2LjgiIHI9IjU3LjYiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIgc3Ryb2tlPSIjZTc0YzNjIiBzdHJva2Utd2lkdGg9IjEzLjUiLz4KPGVsbGlwc2UgY3g9IjE1MS42IiBjeT0iMTU2LjgiIHJ4PSI0MS40IiByeT0iOS45IiBmaWxsPSIjZTc0YzNjIiBmaWxsLW9wYWNpdHk9IjAuMzUiIHRyYW5zZm9ybT0icm90YXRlKC0yNSAxNTEuNiAxNTYuOCkiLz4KPGNpcmNsZSBjeD0iMzYwLjQiIGN5PSIxNTYuOCIgcj0iNTcuNiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjg1IiBzdHJva2U9IiMyN2FlNjAiIHN0cm9rZS13aWR0aD0iMTMuNSIvPgo8ZWxsaXBzZSBjeD0iMzYwLjQiIGN5PSIxNTYuOCIgcng9IjQxLjQiIHJ5PSI5LjkiIGZpbGw9IiMyN2FlNjAiIGZpbGwtb3BhY2l0eT0iMC4zNSIgdHJhbnNmb3JtPSJyb3RhdGUoMjUgMzYwLjQgMTU2LjgpIi8+CjxjaXJjbGUgY3g9IjE1MS42IiBjeT0iMzE4LjgiIHI9IjU3LjYiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC44NSIgc3Ryb2tlPSIjMmU4NmRlIiBzdHJva2Utd2lkdGg9IjEzLjUiLz4KPGVsbGlwc2UgY3g9IjE1MS42IiBjeT0iMzE4LjgiIHJ4PSI0MS40IiByeT0iOS45IiBmaWxsPSIjMmU4NmRlIiBmaWxsLW9wYWNpdHk9IjAuMzUiIHRyYW5zZm9ybT0icm90YXRlKDI1IDE1MS42IDMxOC44KSIvPgo8Y2lyY2xlIGN4PSIzNjAuNCIgY3k9IjMxOC44IiByPSI1Ny42IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9IjAuODUiIHN0cm9rZT0iI2YxYzQwZiIgc3Ryb2tlLXdpZHRoPSIxMy41Ii8+CjxlbGxpcHNlIGN4PSIzNjAuNCIgY3k9IjMxOC44IiByeD0iNDEuNCIgcnk9IjkuOSIgZmlsbD0iI2YxYzQwZiIgZmlsbC1vcGFjaXR5PSIwLjM1IiB0cmFuc2Zvcm09InJvdGF0ZSgtMjUgMzYwLjQgMzE4LjgpIi8+CjxsaW5lIHgxPSIxNTEuNiIgeTE9IjE1Ni44IiB4Mj0iMjU2LjAiIHkyPSIyMzcuOCIgc3Ryb2tlPSIjMWYzYTVmIiBzdHJva2Utd2lkdGg9IjE4LjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8bGluZSB4MT0iMzYwLjQiIHkxPSIxNTYuOCIgeDI9IjI1Ni4wIiB5Mj0iMjM3LjgiIHN0cm9rZT0iIzFmM2E1ZiIgc3Ryb2tlLXdpZHRoPSIxOC4wIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPGxpbmUgeDE9IjE1MS42IiB5MT0iMzE4LjgiIHgyPSIyNTYuMCIgeTI9IjIzNy44IiBzdHJva2U9IiMxZjNhNWYiIHN0cm9rZS13aWR0aD0iMTguMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxsaW5lIHgxPSIzNjAuNCIgeTE9IjMxOC44IiB4Mj0iMjU2LjAiIHkyPSIyMzcuOCIgc3Ryb2tlPSIjMWYzYTVmIiBzdHJva2Utd2lkdGg9IjE4LjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSIxNTEuNiIgY3k9IjE1Ni44IiByPSIxMS43IiBmaWxsPSIjMWYzYTVmIi8+CjxjaXJjbGUgY3g9IjM2MC40IiBjeT0iMTU2LjgiIHI9IjExLjciIGZpbGw9IiMxZjNhNWYiLz4KPGNpcmNsZSBjeD0iMTUxLjYiIGN5PSIzMTguOCIgcj0iMTEuNyIgZmlsbD0iIzFmM2E1ZiIvPgo8Y2lyY2xlIGN4PSIzNjAuNCIgY3k9IjMxOC44IiByPSIxMS43IiBmaWxsPSIjMWYzYTVmIi8+CjxwYXRoIGQ9Ik0yMDcuNCwxODUuNiBIMzA0LjYgUTMzMS42LDE4NS42IDMzMS42LDIxMi42IFYyNjMuMCBRMzMxLjYsMjkwLjAgMzA0LjYsMjkwLjAgSDI1Ni4wIEwyNTAuNiwzMDAuOCBIMjIxLjggTDIxNi40LDI5MC4wIEgyMDcuNCBRMTgwLjQsMjkwLjAgMTgwLjQsMjYzLjAgVjIxMi42IFExODAuNCwxODUuNiAyMDcuNCwxODUuNiBaIiBmaWxsPSIjMWYzYTVmIi8+CjxyZWN0IHg9IjE5Ni42IiB5PSIxOTguMiIgd2lkdGg9IjExOC44IiBoZWlnaHQ9IjYzLjAiIHJ4PSIyMS42IiBmaWxsPSIjZWFmNGZmIi8+CjxjaXJjbGUgY3g9IjIzMC44IiBjeT0iMjI3LjAiIHI9IjE1LjMiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzFmM2E1ZiIgc3Ryb2tlLXdpZHRoPSIyLjciLz4KPGNpcmNsZSBjeD0iMjM1LjMiIGN5PSIyMjIuNSIgcj0iOC4xIiBmaWxsPSIjMWYzYTVmIi8+CjxjaXJjbGUgY3g9IjIzOC4wIiBjeT0iMjE4LjkiIHI9IjIuNyIgZmlsbD0iI2ZmZmZmZiIvPgo8Y2lyY2xlIGN4PSIyODEuMiIgY3k9IjIyNy4wIiByPSIxNS4zIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMxZjNhNWYiIHN0cm9rZS13aWR0aD0iMi43Ii8+CjxjaXJjbGUgY3g9IjI4NS43IiBjeT0iMjIyLjUiIHI9IjguMSIgZmlsbD0iIzFmM2E1ZiIvPgo8Y2lyY2xlIGN4PSIyODguNCIgY3k9IjIxOC45IiByPSIyLjciIGZpbGw9IiNmZmZmZmYiLz4KPHBhdGggZD0iTTI0NS4yLDI0OC42IFEyNTYuMCwyNjEuMiAyNjYuOCwyNDguNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWYzYTVmIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxjaXJjbGUgY3g9IjI1Ni4wIiBjeT0iMjc3LjQiIHI9IjYuMyIgZmlsbD0iIzJlY2M3MSIvPgo8L2c+Cjwvc3ZnPgo=">
 <style>
   :root { --bar: #1f2d3d; --ink: #1d2733; --muted: #5d6b7a; --line: #d5dbe3; --accent: #e67e22; --go: #27ae60; --stop: #c0392b; }
@@ -83,6 +94,7 @@
   .logline.warn { color: #a35a00; }
   .logline.error { color: var(--stop); font-weight: 600; }
   .logline.info { color: var(--muted); }
+  footer a, .mpsig a { color: inherit; }
   footer { display: flex; justify-content: space-between; padding: 4px 12px; font-size: 12px; color: var(--muted); background: #fff; border-top: 1px solid var(--line); }
   body.running #blockly { outline: 3px solid var(--go); outline-offset: -3px; }
   @media (max-width: 1500px) { header h1 small { display: none; } }
@@ -226,10 +238,10 @@
         <strong data-t="MODE_SWARM"></strong><span data-t="MODE_SWARM_D"></span>
       </button>
     </div>
-    <p class="mpsig" data-t="SIGNATURE"></p>
+    <p class="mpsig"><a href="https://www.sivenas.co.uk/" target="_blank" rel="noopener author" data-t="SIGNATURE"></a></p>
   </div>
 </div>
-<footer><span data-t="SIGNATURE">Developed by Tryfon Sivenas</span><span>v0.2</span></footer>
+<footer><a href="https://www.sivenas.co.uk/" target="_blank" rel="noopener author" data-t="SIGNATURE">Developed by Tryfon Sivenas</a><span>v0.2</span></footer>
 <script src="bundle.js"></script>
 </body>
 </html>
