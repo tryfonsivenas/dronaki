@@ -66,14 +66,15 @@ export function buildOutdoor(THREE) {
   const marble = new THREE.MeshStandardMaterial({ color: 0xe3d7bd, roughness: 0.85 });
   const marbleDark = new THREE.MeshStandardMaterial({ color: 0xcfc1a2, roughness: 0.9 });
   const parthenon = makeParthenon(THREE, marble, marbleDark);
-  parthenon.position.set(25, hillTop, 12); acropolis.add(parthenon);
+  parthenon.position.set(10, hillTop, 40); acropolis.add(parthenon);   // near the cliff edge that faces the park
   const erech = makeErechtheion(THREE, marble, marbleDark);
   erech.position.set(18, hillTop, -32); acropolis.add(erech);
   const propy = makePropylaea(THREE, marble, marbleDark);
   propy.position.set(-98, hillTop - 4, -6); acropolis.add(propy);
-  // the hill's long axis runs roughly east-west; place it beyond the flying area
-  acropolis.position.set(520, 0, -470);
-  acropolis.rotation.y = 0.55;
+  // about 500 m from the park; the hill's local +z (the Parthenon's long south side) faces the park,
+  // roughly the view from Filopappou hill
+  acropolis.position.set(370, 0, -335);
+  acropolis.rotation.y = Math.atan2(-370, 335);
   group.add(acropolis);
 
   // ---------------- the city around the hill and Hymettus behind

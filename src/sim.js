@@ -35,7 +35,7 @@ export class Sim {
     this.camera = new THREE.PerspectiveCamera(55, 1, 0.05, 4000);
     this.camera.position.set(-3.2, 1.8, 3.2);
     this.controls = new OrbitControls(this.camera, this.renderer.domElement);
-    this.controls.target.set(0.8, 0.8, -0.8);
+    this.controls.target.set(0.8, 1.15, -0.8);
     this.controls.maxPolarAngle = Math.PI * 0.495;
     this.controls.maxDistance = 40;
     this.hemi = new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.5); this.scene.add(this.hemi);

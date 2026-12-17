@@ -213,6 +213,23 @@ function setRunning(r) {
   document.body.classList.toggle('running', r);
 }
 
+// The block each drone is running now gets a coloured glow: yellow with one drone,
+// the drone's own colour in a swarm. Each drone lights only its current block.
+const lit = new Map();
+function lightBlock(droneId, id) {
+  const old = lit.get(droneId);
+  if (old) old.classList.remove('sb-run');
+  const b = id ? ws.getBlockById(id) : null;
+  if (b) {
+    const g = b.getSvgRoot();
+    const D = sim.drones[droneId - 1];
+    g.style.setProperty('--runc', sim.drones.length > 1 ? '#' + D.color.toString(16).padStart(6, '0') : '#ffcc00');
+    lit.set(droneId, g);
+  } else lit.delete(droneId);
+  for (const g of lit.values()) g.classList.add('sb-run');
+}
+function clearLights() { for (const g of lit.values()) g.classList.remove('sb-run'); lit.clear(); }
+
 // Each drone runs the whole program; a "when start, drone N" block only runs for drone N.
 // Without any start block the program belongs to drone 1, as in a one-drone lesson.
 function generate() {
@@ -256,7 +273,7 @@ async function runProgram() {
   };
   const step = (drone) => async (id) => {
     if (run.stopped) throw new StopError();
-    ws.highlightBlock(id, true);
+    lightBlock(drone.id, id);
     await new Promise((r) => setTimeout(r, 0));
   };
   let fn;
@@ -276,7 +293,7 @@ async function runProgram() {
   if (results.includes('stop')) log(msg('STOPPED'), 'warn');
   else if (results.every((r) => r === 'ok')) log(msg('DONE'), 'info');
   if (sim.drones.some((D) => D.s.airborne && !D.crashed && !D.fall)) log(msg('WARN_NO_LAND'), 'warn');
-  ws.highlightBlock(null);
+  clearLights();
   setRunning(false);
 }
 
