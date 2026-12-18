@@ -77,15 +77,18 @@ RAW.rings = top(chain([
   B('sb_land'),
 ]));
 
-// two drones with different roles: drone 1 draws a square low, drone 2 circles it higher
+// two drones, mirror choreography: drone 1 draws a square low turning right,
+// drone 2 draws the same square higher up turning left; they start and finish together
 const hat = (n, blocks) => ({ ...chain([B('sb_start', { fields: { N: n } }), ...blocks]) });
+const square = (turn) => B('controls_repeat_ext', { inputs: { TIMES: N(4), DO: { block: chain([
+  B('sb_forward', { inputs: { D: N(80) } }), B(turn, { inputs: { A: N(90) } })]) } } });
 RAW.formation = { blocks: { languageVersion: 0, blocks: [
   { ...hat('1', [B('sb_takeoff'), B('sb_light', { fields: { COL: 'red' } }), B('sb_sync'),
-    B('controls_repeat_ext', { inputs: { TIMES: N(4), DO: { block: chain([B('sb_forward', { inputs: { D: N(80) } }), B('sb_cw', { inputs: { A: N(90) } })]) } } }),
-    B('sb_sync'), B('sb_land')]), x: 20, y: 20 },
+    square('sb_cw'),
+    B('sb_sync'), B('sb_blink', { fields: { COL: 'red' }, inputs: { N: N(3) } }), B('sb_land')]), x: 20, y: 20 },
   { ...hat('2', [B('sb_takeoff'), B('sb_light', { fields: { COL: 'green' } }), B('sb_up', { inputs: { D: N(80) } }), B('sb_sync'),
-    B('sb_blink', { fields: { COL: 'green' }, inputs: { N: N(4) } }), B('sb_cw', { inputs: { A: N(360) } }),
-    B('sb_sync'), B('sb_down', { inputs: { D: N(80) } }), B('sb_land')]), x: 380, y: 20 },
+    square('sb_ccw'),
+    B('sb_sync'), B('sb_blink', { fields: { COL: 'green' }, inputs: { N: N(3) } }), B('sb_down', { inputs: { D: N(80) } }), B('sb_land')]), x: 400, y: 20 },
 ] } };
 
 export const EXAMPLES = {
